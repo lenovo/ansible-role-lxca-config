@@ -481,7 +481,6 @@ EXAMPLES = '''
 '''
 
 import os
-import imp
 import json
 from jsonpath_ng.ext import parse
 
